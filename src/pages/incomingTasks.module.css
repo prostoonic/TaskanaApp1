@@ -1,0 +1,17 @@
+.incomingtasks {
+    display: flex;
+    height: 100%;
+    flex-grow: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-basis: min-content;
+}
+
+/* .incomingtasksWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+} */

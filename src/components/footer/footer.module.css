@@ -1,0 +1,44 @@
+.footer {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: var(--font-family-base);
+    display: flex;
+    gap: 3px;
+    justify-content: center;
+    padding-inline: var(--spacing-l);
+    padding-block: var(--spacing-s);
+    color: var(--neutral-600);
+    transition: background-color var(--transition-duration) ease;
+}
+
+.footerText {
+    transition: color var(--transition-duration) ease;
+}
+
+.footerLink {
+    font-family: var(--font-family-base);
+    color: var(--neutral-600);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: none;
+    text-decoration-thickness: auto;
+    text-underline-offset: auto;
+    text-underline-position: from-font;
+    transition: color var(--transition-duration) ease;
+}
+
+.footerLink:hover {
+    color: var(--neutral-800);
+}
+
+.footerLink:focus {
+    color: var(--neutral-800);
+    border-radius: 4px;
+    outline: 2px solid var(--neutral-900);
+}

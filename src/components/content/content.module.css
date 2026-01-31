@@ -1,0 +1,8 @@
+.content {
+    position: relative;
+    display: flex;
+    height: calc(100dvh - 64px);
+    background-color: var(--neutral-0);
+    transition: background-color var(--transition-duration) ease;
+    overflow: hidden;
+}
