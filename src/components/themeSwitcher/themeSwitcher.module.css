@@ -1,0 +1,104 @@
+.themeSwitcher {
+    position: relative;
+    background-color: var(--color-base-800);
+    border-radius: var(--border-radius);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4px;
+    height: 40px;
+    width: 76px;
+    box-sizing: border-box;
+    gap: 4px;
+    cursor: pointer;
+    border: 0;
+}
+
+.themeSwitcherIcon {
+    display: flex;
+    padding: 4px;
+    justify-content: center;
+    align-items: center;
+    z-index: 13;
+    width: 32px;
+    height: 32px;
+    transition: all var(--transition-duration) ease;
+}
+
+
+.sunIcon {
+    color: var(--color-base);
+}
+
+:global(.dark) .sunIcon {
+    color: var(--color-base-600);
+}
+
+:global(.dark) .moonIcon {
+    color: var(--color-base);
+}
+
+.moonIcon {
+    color: var(--color-base-600);
+}
+
+.themeSwitcherIndicator {
+    position: absolute;
+    z-index: 12;
+    background-color: var(--primary-400);
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    left: 4px;
+    transition:
+        transform,
+        background-color,
+        box-shadow,
+        var(--transition-duration) ease;
+    box-shadow: var(--shadow-base);
+}
+
+:global(.dark) .themeSwitcherIndicator {
+    transform: translateX(36px);
+}
+
+:global(.dark) .themeSwitcher:hover .sunIcon {
+    color: var(--color-base-600);
+}
+
+:global(.dark) .themeSwitcher:hover .moonIcon {
+    color: var(--color-base-900);
+}
+
+:global(.dark) .themeSwitcher:focus-visible .sunIcon {
+    color: var(--color-base-600);
+}
+
+:global(.dark) .themeSwitcher:focus-visible .moonIcon {
+    color: var(--color-base-900);
+}
+
+.themeSwitcher:focus-visible {
+    outline: 2px solid var(--color-base);
+    outline-offset: 2px;
+}
+
+.themeSwitcher:focus-visible .themeSwitcherIndicator {
+    box-shadow: var(--shadow-base-hover);
+    background-color: var(--color-base);
+}
+
+.themeSwitcher:hover .sunIcon,
+.themeSwitcher:hover :global(.dark) .moonIcon {
+    color: var(--color-base-900);
+}
+
+.themeSwitcher:focus-visible .sunIcon,
+.themeSwitcher:focus-visible :global(.dark) .moonIcon {
+    color: var(--color-base-900);
+}
+
+.themeSwitcher:hover .themeSwitcherIndicator {
+    background-color: var(--color-base);
+    box-shadow: var(--shadow-base-hover);
+}

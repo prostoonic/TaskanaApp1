@@ -1,0 +1,18 @@
+.navBar {
+    background-color: var(--neutral-100);
+    border-right: 1px solid var(--neutral-300);
+    width: 204px;
+    box-sizing: border-box;
+    padding-left: var(--spacing-s);
+    padding-block: var(--spacing-l);
+    overflow-y: auto;    
+    transition: background-color, border, var(--transition-duration) ease;   
+}
+
+.navBarList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-s); 
+    min-height: 0;      
+}
+

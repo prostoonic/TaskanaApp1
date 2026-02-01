@@ -1,0 +1,12 @@
+.logo {
+    height: 48px;
+    padding: 4px;
+    box-sizing: border-box;
+    background-color: var(--color-black);
+}
+
+.logo:focus-visible {
+    border-radius: var(--border-radius);
+    border: 0;
+    outline: 2px solid var(--color-base);
+}

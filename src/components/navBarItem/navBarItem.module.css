@@ -1,0 +1,49 @@
+.navBarItem {
+    background-color: var(--neutral-800);
+    display: flex;
+    font-family: var(--font-family-base);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    box-sizing: border-box;
+    width: 172px;
+    box-shadow: var(--shadow-base);
+    color: var(--neutral-0);
+    border-radius: var(--border-radius);
+    transition:
+        background-color,
+        shadow,
+        border,
+        outline,
+        var(--transition-duration) ease-in;
+}
+
+.navBarItemLink {
+    display: flex;
+    text-decoration: none;
+    padding: 8px;
+    gap: 8px;
+    color: var(--neutral-0);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navBarItemLink:focus-visible {
+    border-radius: var(--border-radius);
+    background-color: var(--neutral-700);
+    outline: 2px solid var(--neutral-900);
+    outline-offset: 2px;
+}
+
+.navBarItemIcon {
+    transition: fill var(--transition-duration) ease;
+}
+
+.navBarItemText {
+    transition: color var(--transition-duration) ease;
+}
+
+.navBarItem:hover {
+    background-color: var(--neutral-700);
+    box-shadow: var(--shadow-base-hover);
+}

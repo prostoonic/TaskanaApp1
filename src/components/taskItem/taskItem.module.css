@@ -1,0 +1,72 @@
+.taskItemInner {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-block: 8px;
+}
+
+.taskItemCheckBox {
+    display: flex;
+    flex: 0 0 auto;
+    cursor: pointer;
+    min-width: 20px;
+    max-width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    transition: border, outline, var(--transition-duration) ease;
+}
+
+.lowPriority {
+    background-color: transparent;
+    border: 1.5px solid var(--neutral-400);
+}
+
+.lowPriority:hover {
+    border-color: var(--neutral-800);
+}
+
+.lowPriority:focus-visible {
+    border-color: var(--neutral-800);
+    outline: 4px solid var(--neutral-400);
+}
+
+.mediumPriority {
+    background-color: transparent;
+    border: 1.5px solid var(--secondary-300);
+}
+
+.mediumPriority:hover {
+    border-color: var(--secondary-500);
+}
+
+.mediumPriority:focus-visible {
+    border-color: var(--secondary-500);
+    outline: 4px solid var(--secondary-100);
+}
+
+.highPriority {
+    background-color: transparent;
+    border: 1.5px solid var(--primary-300);
+}
+
+.highPriority:hover {
+    border-color: var(--primary-500);
+}
+
+.highPriority:focus-visible  {
+    border-color: var(--primary-500);
+    outline: 4px solid var(--primary-100);
+}
+
+.taskItemText {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: var(--font-family-base);
+    color: var(--neutral-800);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    min-width: 0;
+    transition: color var(--transition-duration) ease;
+}

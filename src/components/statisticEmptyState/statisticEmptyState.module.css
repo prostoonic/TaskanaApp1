@@ -1,0 +1,20 @@
+.statisticEmptyState {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    gap: var(--spacing-l);
+    text-align: center;
+    width: 352px;
+    height: 100%;
+    min-height: 350px;
+    padding-block: var(--spacing-l);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    font-family: var(--font-family-base);
+    color: var(--neutral-800);
+    transition: color var(--transition-duration) ease;
+}

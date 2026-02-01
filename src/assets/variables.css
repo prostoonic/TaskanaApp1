@@ -1,0 +1,88 @@
+:root {
+    --neutral-0: #ffffff;
+    --neutral-100: #fbfbfb;
+    --neutral-200: #f3f3f3;
+    --neutral-300: #ececec;
+    --neutral-400: #bfbfbf;
+    --neutral-500: #8c8c8c;
+    --neutral-600: #6c6c6c;
+    --neutral-700: #393939;
+    --neutral-800: #1c1c1c;
+    --neutral-900: #141414;
+
+    --color-base: #ffffff;
+    --color-base-600: #6c6c6c;
+    --color-base-800: #262626;
+    --color-base-900: #141414;
+    --color-black: #000000;
+
+    --primary-0: #fff4f4;
+    --primary-100: #ffcece;
+    --primary-200: #fca9a9;
+    --primary-300: #f25959;
+    --primary-400: #d51010;
+    --primary-500: #a60c0c;
+    --primary-600: #760909;
+    --primary-400-500: linear-gradient(180deg, var(--base-primary-400) 0%, var(--base-primary-500) 100%);
+
+    --secondary-0: #f5f0ff;
+    --secondary-100: #eadfff;
+    --secondary-200: #d9c5ff;
+    --secondary-300: #b792ff;
+    --secondary-400: #742cff;
+    --secondary-500: #581bcc;
+
+    --spacing-xs: 12px;
+    --spacing-s: 16px;
+    --spacing-l: 24px;
+    
+    --shadow-lg:0 0 12px 4px rgba(0, 0, 0, 0.10);
+
+    --shadow-base: 2px 2px 4px 0 rgba(0, 0, 0, 0.2);
+    --shadow-sm: 2px 2px 4px 0 rgba(0, 0, 0, 0.1);
+
+    --shadow-base-hover: 2px 8px 12px 0 rgba(0, 0, 0, 0.25);
+    --shadow-sm-hover: 2px 8px 12px 0 rgba(0, 0, 0, 0.2);
+
+    --border-radius: 8px;
+
+    --font-family-base: "SourceSans3", sans-serif;
+    --font-size-s: 16px;
+    --font-size-base: 18px;
+    --font-size-l: 24px;
+
+    --transition-duration: 0.2s;
+}
+
+.dark {
+    --neutral-0: #141414;
+    --neutral-100: #1c1c1c;
+    --neutral-200: #262626;
+    --neutral-300: #333333;
+    --neutral-400: #6c6c6c;
+    --neutral-500: #8c8c8c;
+    --neutral-600: #bfbfbf;
+    --neutral-700: #ececec;
+    --neutral-800: #fbfbfb;
+    --neutral-900: #ffffff;
+
+    --primary-0: #300b0b;
+    --primary-100: #461313;
+    --primary-200: #760909;
+    --primary-300: #a60c0c;
+    --primary-400: #d51010;
+    --primary-500: #f25959;
+
+    --secondary-0: #261c3c;
+    --secondary-100: #441a96;
+    --secondary-200: #5500f8;
+    --secondary-300: #803eff;
+    --secondary-400: #9d6aff;
+    --secondary-500: #b792ff;
+
+    --shadow-base: 2px 2px 4px 0 rgba(0, 0, 0, 0.5);
+    --shadow-sm: 2px 2px 4px 0 rgba(0, 0, 0, 0.3);
+
+    --shadow-base-hover: 2px 8px 12px 0 rgba(0, 0, 0, 0.8);
+    --shadow-sm-hover: 2px 8px 12px 0 rgba(0, 0, 0, 0.6);
+}

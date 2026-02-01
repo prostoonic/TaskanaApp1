@@ -1,0 +1,31 @@
+.mainContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    overflow: auto;
+}
+
+.mainContainerHeader {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    background-color: var(--neutral-0);
+    color: var(--neutral-800);
+    padding-block: var(--spacing-l);
+    box-sizing: border-box;
+    padding-inline: 24px;
+
+    display: flex;
+    justify-content: center;
+    transition: background-color var(--transition-duration) ease;
+}
+
+.headerWrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 996px;
+    transition: color var(--transition-duration) ease;
+}
