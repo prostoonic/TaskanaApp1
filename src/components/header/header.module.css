@@ -1,0 +1,18 @@
+.header {
+    box-sizing: border-box;
+    height: 64px;
+    background-color: var(--color-black);
+    display: flex;
+    padding: var(--spacing-xs) var(--spacing-l) var(--spacing-xs) 12px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-base);
+    position: relative;
+    z-index: 10;
+    transition: box-shadow var(--transition-duration) ease;
+}
+
+.buttonGroup {
+    display: flex;
+    gap: var(--spacing-l);
+}
